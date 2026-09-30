@@ -83,11 +83,6 @@ Deliver each DLY280 program as a separate file with the following extension:
 | --- | --- | --- |
 | DLY280 program source | `.dly280` | Mandatory |
 
-The sources are expected to follow the fixed format below:
-
-- A `*` in column 1 marks a comment line.
-- Only columns 1 to 72 are analyzed. Columns 73 onwards (sequence numbers) are ignored.
-- Program calls are written as `CALL 'PROGNAME'` or `CALL "PROGNAME"` (case-insensitive). Program names may contain letters, digits, `_`, `#`, `@`, `.` and `-`.
 
 Create manually a **single Analysis Unit** with the DLY280 technology and select the **root** folder containing the `.dly280` files in the Deploy folder.
 
@@ -119,8 +114,7 @@ One Call to DLY280 Program object is created per distinct called program name ac
 As for any analysis, the following checks must be performed in order to ensure correct results:
 
 - Check the logs described above:
-  * Errors should be fixed.
-  * Warning messages should be explained or fixed. In particular, look for `Could not read file`, `Could not update file`, `Exception while saving object` and `Could not create link`.
+  * Errors should be fixed
 
 - Check the analysis statistics at the end of the analysis log:
 
