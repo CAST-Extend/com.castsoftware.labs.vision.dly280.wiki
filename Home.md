@@ -147,10 +147,9 @@ Custom objects and links will be created in the Analysis Service as follows:
 | --- | --- | --- | --- | --- |
 | callLink | DLY280 Program | Call to DLY280 Program | `CALL 'NAME'` / `CALL "NAME"` | The program calls the named program |
 
-## Sample graphical view in Enlighten
+## Sample graphical view 
 
-[To be added.
-](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.vision.dly280/refs/heads/main/flow.jpg)
+![Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.vision.dly280/refs/heads/main/flow.jpg)
 
 ## List of quality rules
 
