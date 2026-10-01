@@ -149,7 +149,8 @@ Custom objects and links will be created in the Analysis Service as follows:
 
 ## Sample graphical view in Enlighten
 
-To be added.
+[To be added.
+](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.vision.dly280/refs/heads/main/flow.jpg)
 
 ## List of quality rules
 
